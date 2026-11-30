@@ -36,7 +36,7 @@ describe("QuackList", () => {
     expect(screen.queryByText(/Mood:/)).not.toBeInTheDocument()
   })
 
-  it("renders quacks with author info", () => {
+  it("renders quacks with author name and username", () => {
     render(<QuackList quacks={[quack()]} />)
 
     expect(screen.getByText("quack quack")).toBeInTheDocument()
